@@ -29,7 +29,7 @@
 <!-- ===================== 한국어 ===================== -->
 <section id="ko" lang="ko">
 <h2>개인정보처리방침</h2>
-<p class="muted">시행일: 2026년 12월 1일</p>
+<p class="muted">시행일: 2026년 12월 1일 (클라우드 저장 추가)</p>
 
 <h3>1. 운영자 및 적용 대상</h3>
 <p>이 방침은 안드로이드 앱 「바이바이 애로우 (Bye Bye Arrow)」(패키지 이름 kr.byebyearrow.game, 이하 "앱")에 적용됩니다. 앱 운영자(이하 "운영자")는 아래 문의처로 연락할 수 있습니다.</p>
@@ -37,7 +37,7 @@
 <h3>2. 수집하는 정보</h3>
 <p>앱은 회원가입이 없으며 이름, 이메일, 전화번호, 위치 정보, 연락처, 사진을 요구하지 않습니다.</p>
 <ul>
-<li><b>기기에만 저장되는 정보:</b> 게임 진행 상황, 코인, 친구 수집 기록, 설정, 플레이어가 직접 정한 이름(닉네임). 이 정보는 운영자에게 전송되지 않습니다.</li>
+<li><b>기기에만 저장되는 정보:</b> 게임 진행 상황, 코인, 친구 수집 기록, 설정, 플레이어가 직접 정한 이름(닉네임). 이 정보는 운영자에게 전송되지 않습니다. 클라우드 저장을 쓰면 같은 정보가 플레이어의 Google Play 게임즈 계정에 저장됩니다.</li>
 <li><b>아래 서비스가 자동으로 처리하는 정보:</b> 광고 ID, 기기 모델·OS 버전 등 기기 정보, IP 주소, 앱 사용 기록(스테이지 시작·클리어 등), 오류(충돌) 기록.</li>
 </ul>
 
@@ -46,9 +46,9 @@
 <tr><th>서비스</th><th>목적</th><th>처리하는 정보</th></tr>
 <tr><td>Google AdMob</td><td>광고 표시</td><td>광고 ID, 기기 정보, IP 주소, 광고 조회·클릭 기록</td></tr>
 <tr><td>Google Firebase (Analytics, Crashlytics, Remote Config)</td><td>이용 통계, 오류 분석, 게임 설정값 조정</td><td>앱 인스턴스 ID, 광고 ID, 기기 정보, 앱 사용 기록, 충돌 기록</td></tr>
-<tr><td>Google Play 게임즈 서비스</td><td>랭킹(리더보드)</td><td>Play 게임즈 플레이어 ID와 프로필 이름, 점수, 플레이어가 정한 이름</td></tr>
+<tr><td>Google Play 게임즈 서비스</td><td>랭킹(리더보드), 클라우드 저장</td><td>Play 게임즈 플레이어 ID와 프로필 이름, 점수, 플레이어가 정한 이름, 게임 진행 기록</td></tr>
 <tr><td>Meta(Facebook) 앱 이벤트</td><td>광고 성과 측정</td><td>광고 ID, 기기 정보, 앱 설치·사용 이벤트</td></tr>
-<tr><td>Google Play 인앱 업데이트</td><td>새 버전 안내</td><td>앱 버전 정보</td></tr>
+<tr><td>Google Play 인앱 업데이트·인앱 리뷰</td><td>새 버전 안내, 별점 요청</td><td>앱 버전 정보</td></tr>
 </table>
 <p>각 서비스의 개인정보 처리는 해당 회사의 방침을 따릅니다: <a href="https://policies.google.com/privacy">Google</a>, <a href="https://www.facebook.com/privacy/policy/">Meta</a>. 운영자는 정보를 판매하지 않습니다.</p>
 
@@ -88,7 +88,7 @@
 <h3>2. Information we collect</h3>
 <p>The App has no sign-up and does not ask for your name, email, phone number, location, contacts or photos.</p>
 <ul>
-<li><b>Stored only on your device:</b> game progress, coins, collected friends, settings and the player name you choose. This is not sent to the developer.</li>
+<li><b>Stored on your device:</b> game progress, coins, collected friends, settings and the player name you choose. This is not sent to the developer. With cloud save, the same data is kept in your Google Play Games account.</li>
 <li><b>Handled automatically by the services below:</b> advertising ID, device information (model, OS version), IP address, app activity (for example stage starts and clears) and crash logs.</li>
 </ul>
 
@@ -97,9 +97,9 @@
 <tr><th>Service</th><th>Purpose</th><th>Data</th></tr>
 <tr><td>Google AdMob</td><td>Showing ads</td><td>Advertising ID, device info, IP address, ad views and taps</td></tr>
 <tr><td>Google Firebase (Analytics, Crashlytics, Remote Config)</td><td>Usage statistics, crash analysis, game tuning</td><td>App instance ID, advertising ID, device info, app activity, crash logs</td></tr>
-<tr><td>Google Play Games Services</td><td>Leaderboards</td><td>Play Games player ID and profile name, scores, your player name</td></tr>
+<tr><td>Google Play Games Services</td><td>Leaderboards, cloud save</td><td>Play Games player ID and profile name, scores, your player name, game progress</td></tr>
 <tr><td>Meta (Facebook) App Events</td><td>Measuring ad campaigns</td><td>Advertising ID, device info, install and app events</td></tr>
-<tr><td>Google Play In-App Updates</td><td>Update notices</td><td>App version</td></tr>
+<tr><td>Google Play In-App Updates and Reviews</td><td>Update notices, rating requests</td><td>App version</td></tr>
 </table>
 <p>Each service handles data under its own policy: <a href="https://policies.google.com/privacy">Google</a>, <a href="https://www.facebook.com/privacy/policy/">Meta</a>. We do not sell your information.</p>
 
@@ -148,7 +148,7 @@
 <tr><th>サービス</th><th>目的</th><th>取り扱う情報</th></tr>
 <tr><td>Google AdMob</td><td>広告の表示</td><td>広告 ID、端末情報、IP アドレス、広告の表示・タップ記録</td></tr>
 <tr><td>Google Firebase（Analytics、Crashlytics、Remote Config）</td><td>利用統計、エラー分析、ゲーム設定の調整</td><td>アプリインスタンス ID、広告 ID、端末情報、利用記録、クラッシュ記録</td></tr>
-<tr><td>Google Play ゲームサービス</td><td>ランキング</td><td>Play ゲームのプレイヤー ID とプロフィール名、スコア、プレイヤーが決めた名前</td></tr>
+<tr><td>Google Play ゲームサービス</td><td>ランキング、クラウド保存</td><td>Play ゲームのプレイヤー ID とプロフィール名、スコア、プレイヤーが決めた名前、ゲームの進行記録</td></tr>
 <tr><td>Meta（Facebook）アプリイベント</td><td>広告効果の測定</td><td>広告 ID、端末情報、インストール・利用イベント</td></tr>
 <tr><td>Google Play アプリ内アップデート</td><td>新バージョンのお知らせ</td><td>アプリのバージョン</td></tr>
 </table>
@@ -199,7 +199,7 @@
 <tr><th>服務</th><th>目的</th><th>處理的資訊</th></tr>
 <tr><td>Google AdMob</td><td>顯示廣告</td><td>廣告 ID、裝置資訊、IP 位址、廣告瀏覽與點擊紀錄</td></tr>
 <tr><td>Google Firebase（Analytics、Crashlytics、Remote Config）</td><td>使用統計、錯誤分析、遊戲設定調整</td><td>應用程式執行個體 ID、廣告 ID、裝置資訊、使用紀錄、當機紀錄</td></tr>
-<tr><td>Google Play 遊戲服務</td><td>排行榜</td><td>Play 遊戲玩家 ID 與個人資料名稱、分數、玩家自訂名字</td></tr>
+<tr><td>Google Play 遊戲服務</td><td>排行榜、雲端存檔</td><td>Play 遊戲玩家 ID 與個人資料名稱、分數、玩家自訂名字、遊戲進度</td></tr>
 <tr><td>Meta（Facebook）應用程式事件</td><td>衡量廣告成效</td><td>廣告 ID、裝置資訊、安裝與使用事件</td></tr>
 <tr><td>Google Play 應用程式內更新</td><td>新版本通知</td><td>應用程式版本</td></tr>
 </table>
